@@ -1,7 +1,6 @@
 ## Evan Zhang
 
 ## Chintan Modi
-Goofed off
 
 ## Ryan Toth
 
