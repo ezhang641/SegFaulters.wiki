@@ -7,7 +7,7 @@ Utilized Beautiful Soup library and SKLearn Natural Language processing for sent
 
 ## Ryan Toth
 
-Responsible for implementing the web-scraper alongside Evan and creating a backend image caching database to reduce the image loading time on the frontend as well. Ryan also helped implement the SKLearn sentiment analysis on the backend that identified one of 6 emotions based on the verbiage of a product's reviews. Collaborated with Chintan on the creation of the skeletal flask api. 
+Responsible for implementing the web-scraper alongside Evan and creating a backend image caching database to reduce the image loading time on the frontend as well. Ryan also helped implement the SKLearn sentiment analysis on the backend that identified one of 6 emotions based on the verbiage of a product's reviews. Collaborated with Chintan on the creation of the skeletal flask api. Helped configure frontend to enable it to make calls to API.
 
 ## Spencer Semple
 
